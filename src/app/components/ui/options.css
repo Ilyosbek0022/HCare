@@ -1,0 +1,31 @@
+select {
+  padding: 12px;
+  min-height: 2.2rem;
+  border: 2px solid lightgrey;
+  border-radius: 30px;
+  color: black;
+  background-color: white;
+  line-height: 1;
+  min-width: 20ch;
+  box-shadow: 0 0.4rem 0.4rem 0 #2221;
+  transition: 0.6s ease-in;
+}
+
+/* hover */
+select:hover {
+  transform: translateY(-0.2rem);
+  box-shadow: 0 0.8rem 0.8rem 0 #2222;
+  transition: 0.2s ease-out;
+}
+
+/* placeholder option tanlangan bo'lsa */
+select:has(option:checked:first-child) {
+  color: #3338;
+  text-transform: uppercase;
+}
+
+/* option reset */
+select:has(option:checked:first-child) option {
+  color: black;
+  text-transform: none;
+}

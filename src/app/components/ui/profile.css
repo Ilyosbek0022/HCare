@@ -1,0 +1,36 @@
+.flex {
+  display: flex;
+}
+.profile{
+  display:flex;
+}
+
+.profile__image {
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  overflow: hidden;
+}
+
+.profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile__details {
+  cursor: pointer;
+  font-family: "Muli", sans-serif;
+  padding-left: 10px;
+  align-items: center;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.profile__number:hover {
+  color: #337ab7;
+}
+
+.profile__number {
+  color: #03a9f4;
+}

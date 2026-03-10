@@ -1,6 +1,10 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+import "./components/ui/profile.css"
+import "./components/ui/upgradecard.css"
+import "./components/ui/options.css"
+import "./components/ui/chatgpt.css"
+import "./components/ui/tracker.css"
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
